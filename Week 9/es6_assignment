@@ -1,0 +1,58 @@
+// Task 1 – Variables (let vs const)
+const course = "Web Programming";
+let students = 30;
+
+students += 5;
+console.log(`Course: ${course}`);
+console.log(`Total students: ${students}`);
+
+// Task 2 – Arrow Functions
+let square = (x) => x * x;
+
+console.log(`4 squared: ${square(4)}`);
+
+// Task 3 – Template Literals
+const name = "Alice";
+const age = 21;
+const city = "Dallas";
+
+console.log(`My name is ${name}, I am ${age} years old, and I live in ${city}.`);
+
+// Task 4 – Array Destructuring
+let fruits = ["Apple", "Banana", "Cherry"];
+let [firstFruit, secondFruit, thirdFruit] = fruits;
+
+console.log(`${firstFruit}, ${secondFruit}, ${thirdFruit}`);
+
+// Task 5 – Object Destructuring
+const student = {
+    name: "John",
+    major: "Computer Science",
+    year: 2
+};
+
+let { name: studentName, major, year } = student;
+console.log(`${studentName}, ${major}, ${year}`);
+
+// Task 6 – Spread Operator
+const arr1 = [1, 2, 3];
+const arr2 = [4, 5, 6];
+const combinedArr = [...arr1, ...arr2];
+
+console.log(combinedArr);
+
+// Task 7 – Array Method (map)
+const numbers = [1, 2, 3, 4];
+const map = numbers.map(num => num * 3);
+
+console.log(map);
+
+// Task 8 – Array Method (filter)
+let array = [5, 10, 15, 20, 25];
+let filteredArray = array.filter(num => num > 15);
+
+console.log(filteredArray);
+
+// Task 9 – Array Method (forEach)
+const colors = ["red", "green", "blue"];
+colors.forEach(color => console.log(color));
