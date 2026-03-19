@@ -1,0 +1,198 @@
+/* Basic reset so padding/margins behave consistently */
+* {
+  box-sizing: border-box;
+}
+
+/* Page background + default font */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f6fa;
+  color: #222;
+}
+
+/* App card container */
+.app {
+  max-width: 720px;
+  margin: 40px auto;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 14px;
+  padding: 22px;
+}
+
+/* Header spacing */
+.header h1 {
+  margin: 0;
+}
+
+.subtitle {
+  margin: 6px 0 0;
+  color: #555;
+}
+
+/* Form row */
+.task-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+/* Input styling */
+#taskInput {
+  flex: 1;
+  padding: 12px 12px;
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+  outline: none;
+}
+
+#searchInput {
+  flex: 1;
+  padding: 12px 12px;
+  border: 1px solid #cfcfcf;
+  border-radius: 10px;
+  outline: none;
+}
+
+/* Focus outline */
+#taskInput:focus {
+  border-color: #7b7bff;
+}
+
+/* Submit button */
+#submitButton {
+  padding: 12px 16px;
+  background: #4d5bf9;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+#submitButton.disabled {
+  background: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
+
+/* Buttons */
+.btn {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+/* Primary button */
+.primary {
+  background: #4d5bf9;
+  color: white;
+}
+
+/* Ghost (filter) buttons */
+.ghost {
+  background: transparent;
+  border: 1px solid #dcdcdc;
+}
+
+/* Active filter button */
+.ghost.active {
+  border-color: #4d5bf9;
+  color: #4d5bf9;
+  font-weight: bold;
+}
+
+/* Danger buttons */
+.danger {
+  background: #ffe7e7;
+}
+
+/* Error message */
+.error {
+  margin: 10px 2px 0;
+  color: #b00020;
+  min-height: 18px; /* keeps layout stable even when empty */
+}
+
+/* Controls layout */
+.controls {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+/* Counts row */
+.counts {
+  display: flex;
+  gap: 12px;
+  color: #444;
+}
+
+/* Filters and actions wrap nicely */
+.filters,
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* Task list spacing */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0 0;
+}
+
+/* Each task item */
+.task-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 10px;
+  padding: 12px;
+  background: #f1f3ff;
+  border: 1px solid #e1e4ff;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+/* Task text */
+.task-text {
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Done style */
+.task-text.done {
+  text-decoration: line-through;
+  color: #666;
+}
+
+/* Right-side buttons container */
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+/* Small delete button */
+.small {
+  padding: 8px 10px;
+  border-radius: 10px;
+}
+
+/* Footer hint */
+.footer {
+  margin-top: 16px;
+  color: #666;
+  font-size: 14px;
+}
+
+#charCount {
+  color: #888;
+}
+
+.btn.primary.disabled {
+  background: #ccc;
+  color: #666;
+  cursor: not-allowed;
+}
